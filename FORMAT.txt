@@ -1,0 +1,23 @@
+----- ANNA VAULT FILE -----
+Version: 1
+
+KDF: Argon2id
+KDF-Time: 3
+KDF-Memory: 262144
+KDF-Parallelism: 4
+
+Wrapped-Key:
+Purpose: Owner
+Salt: <base64>
+Nonce: <base64>
+Encrypted-Key: <base64>
+
+Wrapped-Key:
+Purpose: Notary
+Salt: <base64>
+Nonce: <base64>
+Encrypted-Key: <base64>
+
+Data-Nonce: <base64>
+----- DATA -----
+<binary ciphertext>

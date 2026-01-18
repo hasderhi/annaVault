@@ -1,0 +1,3 @@
+annavault encrypt input.ascr output.av
+annavault decrypt output.av output.ascr
+annavault info output.av

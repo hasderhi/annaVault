@@ -1,0 +1,29 @@
+HOW TO ACCESS ANNA VAULT FILES
+
+These files are encrypted to protect sensitive personal and business information.
+
+YOU WILL NEED:
+- A computer
+- The password provided by the owner or notary
+- Python 3
+- The file annavault.py
+
+STEPS:
+
+1. Copy all files to your computer
+2. Open a terminal (Command Prompt)
+3. Run:
+
+   python annavault.py decrypt file.av file.txt
+
+4. Enter the password when asked
+5. The decrypted file will appear as plain text
+
+IMPORTANT:
+- Do NOT edit encrypted files
+- Do NOT share passwords
+- If decryption fails, the password is incorrect
+
+If annavault.py does not work:
+- The file format is documented in FILE_FORMAT_SPEC.txt
+- Any competent programmer can reimplement the decryption
